@@ -1,0 +1,14 @@
+#Djangoの不要ファイル・ローカルDB
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+
+# Pythonの仮想環境（フォルダ名が、.venvの場合）
+.venv/
+
+#機械学習の学習済みモデル
+ml_modules/saved_models/*.pkl
+
+#環境変数 (APIキーなどを隠すファイル)
+.env
